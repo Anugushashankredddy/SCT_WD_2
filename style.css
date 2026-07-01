@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.calculator{
+    width:380px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(15px);
+    box-shadow:0 8px 32px rgba(0,0,0,.3);
+}
+
+/* Title */
+
+.title{
+    text-align:center;
+    color:#38bdf8;
+    font-size:2rem;
+    margin-bottom:20px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+/* History */
+
+.history-container{
+    background:rgba(255,255,255,0.08);
+    border-radius:12px;
+    padding:12px;
+    margin-bottom:15px;
+    max-height:140px;
+    overflow-y:auto;
+}
+
+.history-container h3{
+    color:#38bdf8;
+    font-size:1rem;
+    margin-bottom:8px;
+}
+
+#history{
+    list-style:none;
+}
+
+#history li{
+    color:#ddd;
+    padding:5px 0;
+    font-size:0.9rem;
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+/* Display */
+
+#display{
+    width:100%;
+    height:80px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    background:rgba(255,255,255,.15);
+    color:white;
+    font-size:2rem;
+    text-align:right;
+    padding:20px;
+    margin-bottom:20px;
+}
+
+/* Buttons */
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+}
+
+button{
+    height:65px;
+    border:none;
+    border-radius:12px;
+    font-size:1.2rem;
+    font-weight:600;
+    cursor:pointer;
+    background:rgba(255,255,255,.15);
+    color:white;
+    transition:0.3s ease;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    background:rgba(255,255,255,.25);
+}
+
+.operator{
+    background:#3b82f6;
+}
+
+.operator:hover{
+    background:#2563eb;
+}
+
+.equal{
+    grid-column:span 2;
+    background:#22c55e;
+}
+
+.equal:hover{
+    background:#16a34a;
+}
+
+/* Scrollbar */
+
+.history-container::-webkit-scrollbar{
+    width:5px;
+}
+
+.history-container::-webkit-scrollbar-thumb{
+    background:#38bdf8;
+    border-radius:10px;
+}
+
+/* Mobile */
+
+@media(max-width:480px){
+
+    .calculator{
+        width:100%;
+    }
+
+    .title{
+        font-size:1.6rem;
+    }
+
+    button{
+        height:60px;
+    }
+
+    #display{
+        font-size:1.6rem;
+        height:70px;
+    }
+
+    .history-container{
+        max-height:120px;
+    }
+}
